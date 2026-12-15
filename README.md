@@ -4,7 +4,7 @@ A guest can browse five curated products, compare top-rated items in each catego
 
 ## App showcase
 
-[![Watch the OfficeWorks app showcase](docs/assets/officeworks-showcase-poster.jpg)](docs/assets/officeworks-showcase.mp4)
+[![Watch the OfficeWorks app showcase](docs/assets/Screenshot_20261215_230029.png)](docs/assets/officeworks-showcase.mp4)
 
 Select the preview image to open the video.
 
