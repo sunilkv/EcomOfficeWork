@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+.gradle/
+.idea/
+local.properties
+build/
+*.jks
+*.keystore
+.kotlin/
