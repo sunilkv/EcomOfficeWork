@@ -4,9 +4,9 @@ A guest can browse five curated products, compare top-rated items in each catego
 
 ## App showcase
 
-<video src="docs/assets/officeworks-showcase.mp4" controls width="100%"></video>
+[![Watch the OfficeWorks app showcase](docs/assets/officeworks-showcase-poster.jpg)](docs/assets/officeworks-showcase.mp4)
 
-If the video does not play in your Markdown viewer, [open or download the recording](docs/assets/officeworks-showcase.mp4).
+Select the preview image to open the video.
 
 ## Run locally
 
