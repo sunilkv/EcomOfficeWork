@@ -17,7 +17,7 @@ fun Browse(
     open: (Int) -> Unit,
     search: (String) -> Unit,
     back: (() -> Unit)? = null,
-    title: String = "Aisle",
+    title: String = "OfficeWorks",
     initial: String = "",
     onCategory: (String) -> Unit = {},
 ) {

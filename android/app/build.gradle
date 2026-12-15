@@ -7,12 +7,12 @@ plugins {
 }
 kapt { correctErrorTypes true }
 android {
-    namespace 'com.officework.ecom'
+    namespace 'com.officeworks.ecom'
     compileSdk 35
     compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
     defaultConfig {
-        applicationId 'com.officework.ecom'
+        applicationId 'com.officeworks.ecom'
         minSdk 26
         targetSdk 35
         versionCode 1

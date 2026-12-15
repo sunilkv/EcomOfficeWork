@@ -1,13 +1,22 @@
-# Aisle · Product catalogue
+# OfficeWorks · Product catalogue
 
 A guest can browse five curated products, compare top-rated items in each category, search, open details and contact sales. Kotlin and Compose demonstrate native Android state handling. A TypeScript Express service keeps catalogue rules and SMTP configuration independent of the mobile release.
+
+## App showcase
+
+<video src="docs/assets/officeworks-showcase.mp4" controls width="100%"></video>
+
+If the video does not play in your Markdown viewer, [open or download the recording](docs/assets/officeworks-showcase.mp4).
 
 ## Run locally
 
 Install Docker Compose v2 and Android Studio Ladybug Feature Drop or newer with JDK 17 or 21, Android SDK 35 and an Android emulator (API 26+, preferably 35). First builds need internet access for dependencies. No API keys or accounts are required.
 
-1. From the repository root run `docker compose up --build -d`. Check [health](http://localhost:3000/health) after startup and inspect `docker compose logs backend` for provider selection.
-2. Open the **android** directory in Android Studio. Sync Gradle and run **app** on the emulator. The debug build uses http://10.0.2.2:3000, the emulator alias for the host machine.
+1. Start the Node.js API from the repository root with `docker compose up --build -d` (or run the backend separately; see [Alternative startup and tests](#alternative-startup-and-tests)). Check [health](http://localhost:3000/health) and inspect `docker compose logs backend` for provider selection.
+2. Set the API host in [ApiConfig.kt](android/app/src/main/java/com/officework/ecom/config/ApiConfig.kt), then open the **android** directory in Android Studio, sync Gradle and run **app**:
+	- Android emulator talking to a server on your computer: use `10.0.2.2` (the emulator's host-machine alias; this is the default).
+	- Physical Android device on the same Wi-Fi/LAN: use your computer/server's LAN IPv4 address, and ensure port 3000 is reachable through its firewall.
+	- Hosted server: use its public domain name or IP. If it serves HTTPS or uses a port other than 3000, update `BASE_URL` in `ApiConfig.kt` to the matching scheme and port. Keep `/api/` and its trailing slash.
 3. Open a featured item, choose **Enquire**, enter a test name and email, then submit. Verify the thank-you screen and the product details in [Mailpit](http://localhost:8025). Mail stays local. Use synthetic contact data.
 4. Run `docker compose down` to stop the stack and remove the temporary inbox.
 
